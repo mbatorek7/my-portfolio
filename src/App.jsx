@@ -80,7 +80,7 @@ const App = () => {
         <AnimatePresence mode='wait' initial={false}>
           <motion.div
             key={location.pathname}
-            className="fixed inset-0 pointer-events-none"
+            className="fixed inset-0 pointer-events-auto"
           >
             <Routes location={location}>
               {/* control Hero state */}
