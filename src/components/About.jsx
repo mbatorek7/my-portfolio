@@ -23,7 +23,7 @@ const About = () => {
             <span>about_me.doc - Microsoft Word</span>
           </div>
           <div className="flex gap-3">
-            <img src={ctrlBtns} alt="2003 word control buttons" className='w-15 h-5'/>
+            <img src={ctrlBtns} alt="2003 word control buttons" className='w-15 h-5' />
           </div>
         </div>
 
@@ -60,16 +60,16 @@ const About = () => {
             <h1 className="text-4xl font-bold text-center mb-12 text-blue-900">About Me<span className='text-gray-800 animate-pulse'>|</span></h1>
 
             <p className="mb-6 indent-12">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+              Hi! My name is Maegan, but my friends call me Maggie. I am a developer and engineer, who enjoys exploring the intersection of software, hardware, and creative problem-solving.
             </p>
             <p className="mb-6 indent-12">
-              Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt.
+              I attended Valparaiso University as a double major in Computer Science and Engineering, and graduated with a Bachelor's degree in Computer Engineering. I continued my education by attending The Coding Bootcamp at the University of California-Irvine. I have experience working with a variety of technologies, including React, Node.js, Express, and MongoDB. I also have experince with embedded systems, and PCB design.
             </p>
             <p className="mb-6 indent-12">
-              Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+              I eventually saved up enough money to buy a 3D printer. I've been teaching myself how to design and print my own 3D models, and have been experimenting with different print settings in order to learn and improve. I enjoy the process of taking an idea from concept to physical object.  
             </p>
             <p className="mb-6 indent-12">
-              At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, id est laborum et dolorum fuga.
+              I'm always eager to learn new technologies, tackle challenging problems, and explore creative ways to bring ideas to life. Whether I'm writing code, working with hardware, or experimenting with 3D design, I'm driven by curiosity and a desire to keep building.
             </p>
           </div>
         </div>
