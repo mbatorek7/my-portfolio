@@ -13,17 +13,17 @@ const About = () => {
         animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
         exit={{ opacity: 0, y: 600, scale: 0.8, filter: "blur(20px)" }}
         transition={{ duration: 0.8, ease: "easeInOut" }}
-        className="w-full max-w-4xl h-[90vh] mx-auto mt-15 bg-[#d4d0c8] shadow-2xl flex flex-col"
+        className="relative w-[96%] sm:w-[94%] max-w-5xl h-[80dvh] sm:h-[85dvh] mx-auto mt-20 sm:mt-24 bg-[#d4d0c8] shadow-2xl flex flex-col min-h-0"
       >
 
         {/* title bar */}
-        <div className="bg-gradient-to-r from-blue-700 to-blue-800 text-white px-4 py-2 flex items-center justify-between font-bold select-none">
+        <div className="bg-gradient-to-r from-blue-700 to-blue-800 text-white px-2 sm:px-4 py-2 flex items-center justify-between gap-2 font-bold select-none min-w-0 shrink-0">
           <div className="flex items-center gap-3">
             <img src={wordIcon} alt="" className="w-5 h-5" />
-            <span>about_me.doc - Microsoft Word</span>
+            <span className="text-xs sm:text-base truncate">about_me.doc - Microsoft Word</span>
           </div>
           <div className="flex gap-3">
-            <img src={ctrlBtns} alt="2003 word control buttons" className='w-15 h-5' />
+            <img src={ctrlBtns} alt="2003 word control buttons" className='w-12 sm:w-15 h-5 shrink-0 object-contain' />
           </div>
         </div>
 
@@ -34,48 +34,30 @@ const About = () => {
           ))}
         </div>
 
-        {/* Custom XP scrollbar — <style jsx> MUST be inside the same div that has overflow */}
-        <div className="flex-1 overflow-y-auto px-10 py-8 bg-[#d4d0c8]">
-          <style jsx>{`
-            div::-webkit-scrollbar { width: 17px; }
-            div::-webkit-scrollbar-track { background: #d4d0c8; border-left: 1px solid #a0a0a0; }
-            div::-webkit-scrollbar-thumb { 
-              background: #c0c0c0; 
-              border: 1px solid #a0a0a0;
-              border-top-color: #e0e0e0;
-              border-left-color: #e0e0e0;
-              box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
-            }
-            div::-webkit-scrollbar-thumb:hover { background: #a0a0a0; }
-            div::-webkit-scrollbar-button { 
-              display: block; 
-              height: 17px; 
-              background: #d4d0c8; 
-              border: 1px solid #a0a0a0; 
-            }
-          `}</style>
+        {/* Custom XP scrollbar */}
+        <div className="word-document-area flex-1 min-h-0 overflow-y-auto px-2 sm:px-5 md:px-8 py-4 sm:py-6 bg-[#d4d0c8]">
 
           {/* document */}
-          <div className="bg-white shadow-inner mx-auto max-w-3xl min-h-[150vh] p-16 pt-20 font-serif text-lg leading-relaxed text-justify">
-            <h1 className="text-4xl font-bold text-center mb-12 text-blue-900">About Me<span className='text-gray-800 animate-pulse'>|</span></h1>
+          <div className="bg-white shadow-inner mx-auto w-full max-w-3xl min-h-full sm:min-h-[120vh] px-5 sm:px-8 md:px-12 py-8 sm:py-12 md:py-16 font-serif text-base sm:text-lg leading-relaxed text-justify">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12 text-blue-900">About Me<span className='text-gray-800 animate-pulse'>|</span></h1>
 
-            <p className="mb-6 indent-12">
+            <p className="mb-6 indent-6 sm:indent-12">
               Hi! My name is Maegan, but my friends call me Maggie. I am a developer and engineer, who enjoys exploring the intersection of software, hardware, and creative problem-solving.
             </p>
-            <p className="mb-6 indent-12">
+            <p className="mb-6 indent-6 sm:indent-12">
               I attended Valparaiso University as a double major in Computer Science and Engineering, and graduated with a Bachelor's degree in Computer Engineering. I continued my education by attending The Coding Bootcamp at the University of California-Irvine. I have experience working with a variety of technologies, including React, Node.js, Express, and MongoDB. I also have experince with embedded systems, and PCB design.
             </p>
-            <p className="mb-6 indent-12">
-              I eventually saved up enough money to buy a 3D printer. I've been teaching myself how to design and print my own 3D models, and have been experimenting with different print settings in order to learn and improve. I enjoy the process of taking an idea from concept to physical object.  
+            <p className="mb-6 indent-6 sm:indent-12">
+              I eventually saved up enough money to buy a 3D printer. I've been teaching myself how to design and print my own 3D models, and have been experimenting with different print settings in order to learn and improve. I enjoy the process of taking an idea from concept to physical object.
             </p>
-            <p className="mb-6 indent-12">
+            <p className="mb-6 indent-6 sm:indent-12">
               I'm always eager to learn new technologies, tackle challenging problems, and explore creative ways to bring ideas to life. Whether I'm writing code, working with hardware, or experimenting with 3D design, I'm driven by curiosity and a desire to keep building.
             </p>
           </div>
         </div>
 
         {/* Status bar */}
-        <div className="bg-gray-300 border-t border-gray-500 px-4 py-1 text-xs flex justify-between text-gray-700">
+        <div className="bg-gray-300 border-t border-gray-500 px-2 sm:px-4 py-1 text-[10px] sm:text-xs flex justify-between items-center gap-2 text-gray-700 shrink-0">
           <span>Times New Roman 12 pt</span>
           <span>Page 1 Sec 1 Words: 287 100%</span>
         </div>
@@ -84,7 +66,7 @@ const About = () => {
         <img
           src={Clippy}
           alt="Clippy with speech bubble"
-          className="absolute bottom-8 right-8 w-40 pointer-events-none select-none"
+          className="absolute bottom-5 right-2 sm:bottom-8 sm:right-4 w-20 sm:w-28 md:w-36 pointer-events-none select-none"
         />
 
       </motion.div>

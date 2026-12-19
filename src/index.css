@@ -4,3 +4,24 @@ html, body, #root {
   height: 100%;
   overflow: hidden;
 }
+
+.word-document-area::-webkit-scrollbar {
+  width: 17px;
+}
+
+.word-document-area::-webkit-scrollbar-track {
+  background: #d4d0c8;
+  border-left: 1px solid #a0a0a0;
+}
+
+.word-document-area::-webkit-scrollbar-thumb {
+  background: #c0c0c0;
+  border: 1px solid #a0a0a0;
+  border-top-color: #e0e0e0;
+  border-left-color: #e0e0e0;
+  box-shadow: inset 1px 1px 0 #dfdfdf, inset -1px -1px 0 #808080;
+}
+
+.word-document-area::-webkit-scrollbar-thumb:hover {
+  background: #a0a0a0;
+}
