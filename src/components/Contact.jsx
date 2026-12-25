@@ -85,17 +85,17 @@ const Contact = () => {
           ease: "easeIn"
         }
       }}
-      className="fixed inset-0 flex items-center justify-center bg-transparent px-4 overflow-hidden">
-      <div className="w-full max-w-2xl border-4 border-gray-500 rounded-lg overflow-hidden shadow-2xl">
+      className="fixed inset-0 flex items-center justify-center bg-transparent px-3 py-20 sm:px-4 sm:py-4 overflow-y-auto">
+      <div className="w-full max-w-2xl max-h-full border-4 border-gray-500 rounded-lg overflow-hidden shadow-2xl">
         {/* create title bar for new message */}
-        <div className="bg-gradient-to-r from-gray-700 to-gray-900 px-3 py-1 flex items-center justify-between">
+        <div className="bg-gradient-to-r from-gray-700 to-gray-900 px-3 py-2 flex items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <div className="w-4 h-4 bg-red-600 rounded-full"></div>
             <div className="w-4 h-4 bg-yellow-500 rounded-full"></div>
             {/* add animation to green dot only to appear online */}
             <div className="w-4 h-4 bg-green-500 rounded-full animate-pulse"></div>
           </div>
-          <span className="text-white font-bold text-sm tracking-wider">
+          <span className="text-white font-bold text-xs sm:text-sm tracking-wide truncate">
             AOL Instant Messenger™ – Send Message To: mbatorek7
           </span>
           <div className="w-16"></div>
@@ -116,7 +116,7 @@ const Contact = () => {
         <form onSubmit={handleSend}
           className="bg-gray-800 bg-opacity-95 p-4 border-t-4 border-gray-600">
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4">
             <input
               name="name"
               placeholder="Screen Name"
@@ -140,7 +140,7 @@ const Contact = () => {
             className="w-full bg-gray-900 border-2 border-lime-600 px-4 py-3 text-lime-400 placeholder-gray-600 font-mono text-sm resize-none focus:outline-none focus:border-lime-400 mb-4"
           />
 
-          <div className="flex justify-start items-center gap-6">
+          <div className="flex flex-wrap justify-start items-center gap-4">
             <button
               type="submit"
               disabled={isLoading}
@@ -150,7 +150,7 @@ const Contact = () => {
               {isLoading ? "SENDING..." : "SEND"}
             </button>
 
-            {status && <p className="text-yellow-400 font-mono text-lg">{status}</p>}
+            {status && <p className="text-yellow-400 font-mono text-sm sm:text-lg break-words">{status}</p>}
           </div>
 
         </form>
